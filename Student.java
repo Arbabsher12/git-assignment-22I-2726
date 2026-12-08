@@ -16,11 +16,7 @@ public class Student {
     }
     char grade() {
         double avg = average();
-<<<<<<< HEAD
-        if (avg >= 90) return 'A';
-=======
         if (avg >= 85) return 'A';
->>>>>>> feature-grading
         else if (avg >= 70) return 'B';
         else if (avg >= 60) return 'C';
         else return 'F';
