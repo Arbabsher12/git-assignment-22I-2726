@@ -14,4 +14,11 @@ public class Student {
         for (int m : marks) sum += m;
         return (double) sum / marks.length;
     }
+    char grade() {
+        double avg = average();
+        if (avg >= 80) return 'A';
+        else if (avg >= 70) return 'B';
+        else if (avg >= 60) return 'C';
+        else return 'F';
+    }
 }
